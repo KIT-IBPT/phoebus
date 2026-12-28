@@ -21,6 +21,13 @@
       <version>1.3</version>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>org.testcontainers</groupId>
+      <artifactId>kafka</artifactId>
+      <!-- Version 2.x requires a newer jackson-annotations than ${jackson.version} -->
+      <version>1.21.4</version>
+      <scope>test</scope>
+    </dependency>
 
     <dependency>
       <groupId>org.phoebus</groupId>
@@ -84,6 +91,8 @@
             </goals>
             <configuration>
               <outputDirectory>${project.build.directory}/lib</outputDirectory>
+              <!-- Do not distribute test dependencies -->
+              <includeScope>runtime</includeScope>
               <overWriteReleases>false</overWriteReleases>
               <overWriteSnapshots>false</overWriteSnapshots>
               <overWriteIfNewer>true</overWriteIfNewer>

@@ -21,6 +21,13 @@
       <scope>test</scope>
     </dependency>
     <dependency>
+      <groupId>org.testcontainers</groupId>
+      <artifactId>testcontainers</artifactId>
+      <!-- Version 2.x requires a newer jackson-annotations than ${jackson.version} -->
+      <version>1.21.4</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
         <artifactId>jackson-core</artifactId>
         <version>${jackson.version}</version>
